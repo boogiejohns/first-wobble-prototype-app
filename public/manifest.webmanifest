@@ -1,0 +1,24 @@
+{
+  "name": "Sunny Scholar",
+  "short_name": "Sunny Scholar",
+  "description": "돌봄 위기 뒤 첫 학업 흔들림을 점검하고 대응 순서를 안내하는 모바일 웹앱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f9ff",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
